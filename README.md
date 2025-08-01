@@ -34,7 +34,15 @@ This project:
 
 ## 🚀 Try the App
 
-🔗 **Live App**: [Click here to open the translation demo on Hugging Face Spaces](https://huggingface.co/spaces/prakadeesh01/spanglish-net)
+<p>
+  🔗 <strong>Live App</strong>: 
+  <a href="https://huggingface.co/spaces/pragi007/SpanGlishNet">
+    <img src="https://img.shields.io/badge/🤗%20HuggingFace-SpanGlishNet-blue" style="vertical-align: middle; margin-left: 6px;" />
+  </a>
+  <em>(click badge)</em>
+</p>
+
+
 
 ---
 
