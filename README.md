@@ -1,3 +1,14 @@
+---
+title: SpanGlishNet
+emoji: 🌐
+colorFrom: pink
+colorTo: yellow
+sdk: streamlit
+sdk_version: "1.32.0"
+app_file: app.py
+pinned: false
+---
+
 <p align="center">
   <img src="img/image3.jpeg" alt="SpanGlishNet Banner" style="max-width:100%;" />
 </p>
