@@ -8,8 +8,8 @@ def get_base64_image(image_path):
         return base64.b64encode(f.read()).decode()
 
 # Image paths
-logo_base64 = get_base64_image("img\logo1.png")
-bg_base64 = get_base64_image("img\bg4.jpg")
+logo_base64 = get_base64_image("img/logo1.png")
+bg_base64 = get_base64_image("img/bg4.jpg")
 
 # === BACKGROUND + UI STYLING ===
 st.markdown(
